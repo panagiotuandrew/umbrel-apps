@@ -1,0 +1,15 @@
+
+## Do not modify anything below this line, unless you know what you're doing.
+
+api:
+  listen: ":11984"
+  username: "${GO2RTC_USERNAME:admin}"
+  password: "${GO2RTC_PASSWORD}"
+rtsp:
+  listen: ":18554"
+  username: "${GO2RTC_USERNAME:admin}"
+  password: "${GO2RTC_PASSWORD}"
+srtp:
+  listen: ":18443"
+webrtc:
+  listen: ":18555"

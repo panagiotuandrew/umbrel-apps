@@ -1,0 +1,14 @@
+version: "3.7"
+
+services:
+  go2rtc:
+    image: ghcr.io/alexxit/go2rtc:1.9.14@sha256:675c318b23c06fd862a61d262240c9a63436b4050d177ffc68a32710d9e05bae
+    network_mode: host
+    restart: unless-stopped
+
+    environment:
+      GO2RTC_USERNAME: admin
+      GO2RTC_PASSWORD: ${APP_PASSWORD}
+
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config

@@ -1,0 +1,49 @@
+manifestVersion: 1
+id: go2rtc
+category: automation
+name: go2rtc
+version: "1.9.14"
+tagline: "The ultimate camera streaming application"
+description: >-
+  go2rtc is the ultimate camera streaming application with support for dozens formats and protocols.
+
+
+  Features include:
+
+  - Zero-delay for many [supported protocols](https://github.com/AlexxIT/go2rtc/blob/master/README.md#codecs-madness) (lowest possible streaming latency)
+
+  - [Streaming input](https://github.com/AlexxIT/go2rtc/blob/master/README.md#streaming-input) from dozens of formats and protocols
+
+  - [Streaming output](https://github.com/AlexxIT/go2rtc/blob/master/README.md#streaming-output) in all popular formats
+
+  - [Streaming ingest](https://github.com/AlexxIT/go2rtc/blob/master/README.md#streaming-ingest) in a number of popular formats
+
+  - [Publish](https://github.com/AlexxIT/go2rtc/blob/master/README.md#publish-stream) any source to popular streaming services (YouTube, Telegram)
+
+  - On-the-fly transcoding only if necessary via [FFmpeg](https://github.com/AlexxIT/go2rtc/blob/master/internal/ffmpeg/README.md)
+
+  - [Two-way audio](https://github.com/AlexxIT/go2rtc/blob/master/README.md#two-way-audio) support for many formats
+
+  - [Streaming audio](https://github.com/AlexxIT/go2rtc/blob/master/README.md#stream-to-camera) to all cameras with [two-way audio](https://github.com/AlexxIT/go2rtc/blob/master/README.md#two-way-audio) support
+
+  - Mixing tracks from different sources to single stream
+
+  - [Auto-match](https://github.com/AlexxIT/go2rtc/blob/master/www/README.md#javascript-api) client-supported streaming formats and codecs
+
+  - [Streaming statistics](https://github.com/AlexxIT/go2rtc/blob/master/README.md#streaming-stats) for all active connections
+developer: AlexxIT
+website: https://github.com/AlexxIT
+dependencies: []
+repo: https://github.com/AlexxIT/go2rtc
+support: https://github.com/AlexxIT/go2rtc/issues
+port: 11984
+gallery: []
+path: ""
+defaultUsername: "admin"
+deterministicPassword: true
+torOnly: false
+permissions:
+  - GPU
+releaseNotes: ""
+submitter: panagiotuandrew
+submission: ""
